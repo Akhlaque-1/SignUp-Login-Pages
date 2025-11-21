@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartBank Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="auth-card">
+    <h2>Welcome Back</h2>
+
+    <div id="alertBox"></div>
+
+    <form id="loginForm">
+      <div class="input-group">
+        <input type="email" id="loginEmail" required placeholder=" ">
+        <label>Email</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="loginPassword" required placeholder=" ">
+        <label>Password</label>
+        <span class="eye" id="eyeLogin">👁️</span>
+      </div>
+
+      <button class="btn" id="loginBtn">Login</button>
+    </form>
+
+    <p class="small-text">
+      Don’t have an account?
+      <a href="register.html">Register</a>
+    </p>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

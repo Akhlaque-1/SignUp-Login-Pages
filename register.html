@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="auth-card">
+    <h2>Create Account</h2>
+
+    <div id="alertBox"></div>
+
+    <form id="registerForm">
+      
+      <div class="input-group">
+        <input type="text" id="regName" required placeholder=" ">
+        <label>Full Name</label>
+      </div>
+
+      <div class="input-group">
+        <input type="email" id="regEmail" required placeholder=" ">
+        <label>Email</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="regPassword" required placeholder=" ">
+        <label>Password</label>
+        <span class="eye" id="eyeReg">👁️</span>
+      </div>
+
+      <button class="btn" id="registerBtn">Register</button>
+    </form>
+
+    <p class="small-text">
+      Already have an account?
+      <a href="index.html">Login</a>
+    </p>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

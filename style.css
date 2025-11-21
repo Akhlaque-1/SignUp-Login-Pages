@@ -1,0 +1,143 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: #fff;
+}
+
+/* ===== AUTH CARD ===== */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  padding: 34px;
+  border-radius: 16px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+  animation: fadeSlide 0.7s ease;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+/* ===== FLOATING INPUTS ===== */
+.input-group {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  color: #fff;
+  background: rgba(255,255,255,0.07);
+  border-radius: 10px;
+}
+
+.input-group label {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  font-size: 15px;
+  color: #cbd5e1;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 12px;
+  font-size: 12px;
+  color: #38bdf8;
+}
+
+/* ===== PASSWORD SHOW/HIDE ===== */
+.eye {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #cbd5e1;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  width: 100%;
+  padding: 14px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 10px;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+}
+
+/* loader on login button */
+.btn.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.btn.loading::after {
+  content: "⏳";
+  margin-left: 10px;
+}
+
+/* ===== ALERTS ===== */
+.alert {
+  padding: 12px;
+  text-align: center;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.alert.error { background: #ef4444; }
+.alert.success { background: #22c55e; }
+
+/* ===== Small text ===== */
+.small-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.small-text a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.small-text a:hover {
+  text-decoration: underline;
+}
